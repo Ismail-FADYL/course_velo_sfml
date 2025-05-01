@@ -2,63 +2,58 @@
 #include <iostream>
 #include <cmath>
 
-Menu::Menu(float width, float height)
-    : selectedOptionIndex(0),
-    animationOffset(0)
+Menu::Menu(float width, float height): selectedOptionIndex(0)
 {
     // Charger la police
-    if (!font.loadFromFile("ComicRelief-Regular.ttf"))
+    try
     {
-        std::cerr << "Erreur : Impossible de charger la police." << std::endl;
+        font.loadFromFile("ComicRelief-Regular.ttf");
     }
-
-    // Charger une texture pour le fond
-    if (!backgroundTexture.loadFromFile("Fenetre/ArrierePlan.jpg"))
+	catch (const std::exception& e)
     {
-        std::cerr << "Erreur : Impossible de charger l'image de fond." << std::endl;
+		std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
     }
+    try
+    {
+        backgroundTexture.loadFromFile("Fenetre/ArrierePlan.jpg");
+    }
+    catch (const std::exception& e)
+    {
+		std::cerr << "Erreur de chargement de l'image de fond : " << e.what() << std::endl;
+    }
+ 
 
     // Centrer le fond
-    sf::Vector2u textureSize = backgroundTexture.getSize();
-    sf::Vector2u windowSize(width,height);
-    background.setTexture(backgroundTexture);
-
-
-    float scaleX = static_cast<float>(windowSize.x) / textureSize.x;
-    float scaleY = static_cast<float>(windowSize.y) / textureSize.y;
-    background.setScale(scaleX, scaleY);
-    background.setPosition(0, 0);
-
-
-
-    background.setTexture(backgroundTexture);
-	background.setPosition(0, 0);
+	sf::Vector2u textureSize = backgroundTexture.getSize();  //pour obtenir la taille de l'image
+	sf::Vector2u windowSize(width, height);   //pour obtenir la taille de la fenetre
+	background.setTexture(backgroundTexture);  //pour appliquer l'image de fond
+    float scaleX =float(windowSize.x) / textureSize.x;  
+    float scaleY =float(windowSize.y) / textureSize.y;
+	background.setScale(scaleX, scaleY);  //pour redimensionner l'image de fond
+   
 
 
     titleText.setFont(font);
     titleText.setString("Course_a_Velo");
     titleText.setCharacterSize(100);
     titleText.setFillColor(sf::Color::Black);
-    titleText.setPosition( width / 2 - titleText.getGlobalBounds().width / 2, height * 0.1f);
+	titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, height * 0.1);  //pour centrer les trois menu
 
     // Initialiser les options du menu
-    std::vector<std::string> options = { "Jouer", "A propos", "Quitter" };
-
-    for (size_t i = 0; i < options.size(); ++i)
+    std::vector<std::string> options = { "Jouer","Style", "A propos", "Quitter" };
+    int i;
+    for ( i = 0; i < options.size(); ++i)
     {
         sf::Text text;
         text.setFont(font);
         text.setString(options[i]);
-        text.setCharacterSize(40);
+        text.setCharacterSize(30);
         text.setFillColor(i == 0 ? sf::Color::Red : sf::Color::Black);
-        text.setPosition(width / 2 - text.getGlobalBounds().width / 2, height * 0.7f + i * 60);
+        text.setPosition(width / 2 - text.getGlobalBounds().width / 2, height * 0.7f + i * 45);
         menuOptions.push_back(text);
     }
 }
 
-Menu::~Menu()
-{
-}
 
 void Menu::draw(sf::RenderWindow& window)
 {
@@ -70,10 +65,7 @@ void Menu::draw(sf::RenderWindow& window)
         // Appliquer un effet d'animation aux options sélectionnées
         if (&option == &menuOptions[selectedOptionIndex])
         {
-            option.setPosition(
-                option.getPosition().x + 5 * sin(animationOffset * 2),
-                option.getPosition().y
-            );
+            option.setPosition(option.getPosition().x ,option.getPosition().y);
         }
         window.draw(option);
     }
@@ -91,7 +83,7 @@ void Menu::moveUp()
 
 void Menu::moveDown()
 {
-    if (selectedOptionIndex < menuOptions.size() - 1)
+    if (selectedOptionIndex < 3)
     {
         menuOptions[selectedOptionIndex].setFillColor(sf::Color::Black);
         selectedOptionIndex++;
@@ -104,24 +96,3 @@ int Menu::getSelectedOption() const
     return selectedOptionIndex;
 }
 
-void Menu::update(sf::Time deltaTime)
-{
-    animationOffset += deltaTime.asSeconds();
-}
-
-void Menu::setPosition(float x, float y)
-{
-    // Déplacer tous les éléments du menu
-    sf::Vector2f offset(
-        x - background.getPosition().x,
-        y - background.getPosition().y
-    );
-
-    background.move(offset);
-    titleText.move(offset);
-
-    for (auto& option : menuOptions)
-    {
-        option.move(offset);
-    }
-}

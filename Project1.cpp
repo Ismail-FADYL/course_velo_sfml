@@ -5,9 +5,11 @@
 #include "Game.h"
 #include "Menu.h"
 #include "About.h"
+#include "Style.h"
 
 int main()
 {
+	int selectedStyle = 1;
     // Dimensions de la fenêtre
     const float windowWidth = 800.0f;
     const float windowHeight = 600.0f;
@@ -22,8 +24,7 @@ int main()
     // Initialisation de la section "À propos"
     About about(windowWidth, windowHeight);
 
-    // État du jeu
-    enum GameState { MENU, PLAY, ABOUT, EXIT };
+    enum GameState { MENU,STYLE, PLAY, ABOUT, EXIT };
     GameState currentState = MENU;
 
     // Boucle principale
@@ -56,11 +57,16 @@ int main()
                         {
                             currentState = PLAY;
                         }
-                        else if (selectedOption == 1) // À propos
+                        else if (selectedOption == 1) // Style
+                        {
+                            currentState = STYLE;
+                        }
+
+                        else if (selectedOption == 2) // À propos
                         {
                             currentState = ABOUT;
                         }
-                        else if (selectedOption == 2) // Quitter
+                        else if (selectedOption == 3) // Quitter
                         {
                             currentState = EXIT;
                         }
@@ -79,15 +85,29 @@ int main()
         // Gestion des états
         if (currentState == MENU)
         {
-            //window.clear(sf::Color::Black); // Fond noir pour le menu
             menu.draw(window);
             window.display();
         }
+
+        //Le style de jeux
+        else if (currentState == STYLE)
+        {
+            Style styleMenu(windowWidth, windowHeight);
+            int style = styleMenu.display(window);
+            if (style == -1) {
+                currentState = MENU; 
+            }
+            else {
+                selectedStyle = style;
+                std::cout << "Style sélectionné : " << selectedStyle << std::endl;
+                currentState = MENU;
+            }
+        }
         else if (currentState == PLAY)
         {
-            Game game;
+            Game game(selectedStyle);
             game.run(); // La méthode run() gère son propre rendu
-            currentState = MENU; // Retour au menu après la fin du jeu
+            currentState = MENU;
         }
         else if (currentState == ABOUT)
         {

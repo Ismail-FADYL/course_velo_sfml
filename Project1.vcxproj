@@ -137,13 +137,13 @@
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="Project1.cpp" />
     <ClCompile Include="Road.cpp" />
-    <ClCompile Include="Timer.cpp" />
+    <ClCompile Include="Style.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="About.h" />
     <ClInclude Include="Collision.h" />
     <ClInclude Include="Game.h" />
-    <ClInclude Include="Timer.h" />
+    <ClInclude Include="Style.h" />
     <ClInclude Include="Menu.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="Road.h" />

@@ -2,23 +2,21 @@
 
 class Menu  
 {  
-public:  
-   Menu(float width, float height);  
-   ~Menu();  
-
-   void draw(sf::RenderWindow& window);  
-   void moveUp();  
-   void moveDown();  
-   int getSelectedOption() const;  
-   void update(sf::Time deltaTime);  
-   void setPosition(float x, float y);  
-
 private:  
+	//float width, height;
+	sf::RenderWindow window;///nouvel window
    sf::Font font;  
-   sf::Texture backgroundTexture; // Déclaration de backgroundTexture  
+   sf::Texture backgroundTexture;  
    sf::Sprite background;  
    sf::Text titleText;  
    std::vector<sf::Text> menuOptions;  
-   size_t selectedOptionIndex;  
-   float animationOffset;  
+   int selectedOptionIndex;  
+public:
+	Menu(float width, float height);
+	void draw(sf::RenderWindow& window);
+	void moveUp();
+	void moveDown();
+	int getSelectedOption() const;
+
+
 };

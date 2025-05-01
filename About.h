@@ -6,16 +6,13 @@
 
 class About
 {
-public:
-    About(float width, float height);
-    ~About();
-
-    void draw(sf::RenderWindow& window);
-    void setText(const std::string& text);
-
 private:
     sf::Font font;
     sf::Text aboutText;
+public:
+    About(float width, float height);
+    void draw(sf::RenderWindow& window);
+
 };
 
 #endif

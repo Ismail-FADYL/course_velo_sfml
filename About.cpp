@@ -3,37 +3,25 @@
 
 About::About(float width, float height)
 {
-    // Charger la police
-    if (!font.loadFromFile("ComicRelief-Regular.ttf")) // Remplacez par le chemin de votre police
+    try
     {
-        std::cerr << "Erreur : Impossible de charger la police." << std::endl;
+        font.loadFromFile("ComicRelief-Regular.ttf");
     }
-
-    // Initialiser le texte "À propos"
+	catch (const std::exception& e)
+	{
+		std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
+	}
     aboutText.setFont(font);
     aboutText.setCharacterSize(24);
     aboutText.setFillColor(sf::Color::White);
-    aboutText.setString("A propos du jeu:\n\n"
+    aboutText.setString("A propos du jeu:\n" 
         "Ce jeu de course à vélo est conçu pour tester\n"
         "vos compétences en évitant les obstacles\n"
-        "et en terminant dans le temps imparti.\n\n" 
+        "et en terminant dans le temps imparti.\n" 
         "Amusez-vous bien !");
-    aboutText.setPosition(width / 2.0f - aboutText.getGlobalBounds().width / 2.0f, height / 4.0f);
+    aboutText.setPosition(width / 2 - aboutText.getGlobalBounds().width / 2, height / 4);
 }
-
-About::~About()
-{
-    // Rien à nettoyer pour l'instant
-}
-
 void About::draw(sf::RenderWindow& window)
 {
     window.draw(aboutText);
-}
-
-void About::setText(const std::string& text)
-{
-    aboutText.setString(text);
-    // Recentrer le texte après modification
-    aboutText.setPosition(aboutText.getPosition().x, aboutText.getPosition().y);
 }

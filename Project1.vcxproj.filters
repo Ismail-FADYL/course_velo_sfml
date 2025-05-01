@@ -30,7 +30,7 @@
     <ClCompile Include="Road.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
-    <ClCompile Include="Timer.cpp">
+    <ClCompile Include="Style.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
     <ClCompile Include="Collision.cpp">
@@ -53,7 +53,7 @@
     <ClInclude Include="Road.h">
       <Filter>Fichiers sources</Filter>
     </ClInclude>
-    <ClInclude Include="Timer.h">
+    <ClInclude Include="Style.h">
       <Filter>Fichiers sources</Filter>
     </ClInclude>
     <ClInclude Include="Collision.h">

@@ -3,44 +3,28 @@
 
 Player::Player()
 {
-    // Charger la texture pour le joueur (vélo)
-    if (!texture.loadFromFile("Fenetre/Velo.png"));
+    try
     {
-        std::cerr << "Erreur : Impossible de charger la texture du joueur." << std::endl;
-        //exit(EXIT_FAILURE); // Arrête le programme
-    }
+        texture.loadFromFile("Fenetre/Velo.png");
+	}
+	catch (const std::exception& e)
+	{
+		std::cerr << "Erreur de chargement de la texture : " << e.what() << std::endl;
+
+	}
+    
+    
     sprite.setTexture(texture);
-	sprite.setPosition(0, 0); // Position initiale du joueur
-	sprite.setScale(0.1f, 0.1f); // Échelle pour ajuster la taille du sprite
+	sprite.setScale(0.3f, 0.3f);
 }
 
-Player::~Player()
-{
-    // Rien à nettoyer pour l'instant
-}
-
-void Player::setPosition(float x, float y)
-{
-    sprite.setPosition(x, y);
-}
-
-sf::Vector2f Player::getPosition() const
-{
-    return sprite.getPosition();
-}
-
-void Player::move(float offsetX, float offsetY)
-{
-    sprite.move(offsetX, offsetY);
-}
 
 void Player::draw(sf::RenderWindow& window)
 {
     window.draw(sprite);
 }
 
-sf::FloatRect Player::getBounds() const
+void Player::move(float offsetX, float offsetY)
 {
-    return sprite.getGlobalBounds(); // Retourne les limites globales du sprite pour les collisions
+    sprite.move(offsetX, offsetY);
 }
-

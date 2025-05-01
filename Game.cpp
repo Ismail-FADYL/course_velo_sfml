@@ -1,71 +1,32 @@
 #include "Game.h"
+#include "Style.h"
 #include <iostream>
+#include <cstdlib>
 
-Game::Game() : window(sf::VideoMode(800, 600), "Jeu de course à vélo") /*road(800.0f, 600.0f)*/
+Game::Game(int style) : window(sf::VideoMode(800, 600), "Jeu de course à vélo"), rectTime(0), style(style)
 {
     window.setFramerateLimit(60);
-    //if (!backgroundTexture.loadFromFile("Fenetre/Iage.jpg")) // Remplacez par le chemin de votre image
-    //{
-    //    std::cerr << "Erreur : Impossible de charger l'image d'arrière-plan." << std::endl;
-    //}
-    //backgroundSprite.setTexture(backgroundTexture);
+
+    try
+    {
+        font.loadFromFile("ComicRelief-Bold.ttf"); // Remplacez par le chemin de votre police
+    }
+    catch (const std::exception& e)
+    {
+        std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
+    }
+    // La couleur de fond de la fenêtre
     background.setSize(sf::Vector2f(800, 600));
-    background.setFillColor(sf::Color::Cyan); // Couleur grise
-
-    // Initialisation des murs (adapte les positions et tailles selon ton image)
-    sf::RectangleShape wall1(sf::Vector2f(200, 50));
-    wall1.setPosition(100, 100);
-    wall1.setFillColor(sf::Color::Green);
-    walls.push_back(wall1);
-
-    sf::RectangleShape wall2(sf::Vector2f(50, 150));
-    wall2.setPosition(350, 50);
-    wall2.setFillColor(sf::Color::Green);
-    walls.push_back(wall2);
-
-    sf::RectangleShape wall3(sf::Vector2f(250, 50));
-    wall3.setPosition(450, 200);
-    wall3.setFillColor(sf::Color::Green);
-    walls.push_back(wall3);
-
-    sf::RectangleShape wall4(sf::Vector2f(50, 100));
-    wall4.setPosition(650, 100);
-    wall4.setFillColor(sf::Color::Green);
-    walls.push_back(wall4);
-
-    sf::RectangleShape wall5(sf::Vector2f(300, 50));
-    wall5.setPosition(500, 350);
-    wall5.setFillColor(sf::Color::Green);
-    walls.push_back(wall5);
-
-    sf::RectangleShape wall6(sf::Vector2f(50, 150));
-    wall6.setPosition(400, 400);
-    wall6.setFillColor(sf::Color::Green);
-    walls.push_back(wall6);
-
-    sf::RectangleShape wall7(sf::Vector2f(200, 50));
-    wall7.setPosition(150, 500);
-    wall7.setFillColor(sf::Color::Green);
-    walls.push_back(wall7);
-
-    // Initialisation de la zone de départ
-    startArea.setSize(sf::Vector2f(150, 50));
-    startArea.setPosition(0, 250);
-    startArea.setFillColor(sf::Color::Green);
-
-    // Initialisation de la zone d'arrivée
-    finishArea.setSize(sf::Vector2f(100, 50));
-    finishArea.setPosition(700, 500);
-    finishArea.setFillColor(sf::Color::Green);
-    
+    /*background.setFillColor(sf::Color::Cyan);*/
 
 }
 
 
 Game::~Game()
-{
-    // Nettoyage des ressources si nécessaire
+{    
+       rectangles.erase(rectangles.begin(), rectangles.end());
 }
+
 
 void Game::run()
 {
@@ -96,55 +57,193 @@ void Game::processEvents()
                 window.close();
             }
         }
+
     }
+
 }
 
 void Game::update(sf::Time deltaTime)
 {
 
-    for (auto& wall : walls) {
-        // Déplacement
-        wall.move(-wallSpeed * deltaTime.asSeconds(), 0);
 
-        // Réapparition avec marge et positionnement précis
-        if (wall.getPosition().x + wall.getSize().x < -5.0f) {
-            wall.setPosition(window.getSize().x + wall.getSize().x, wall.getPosition().y);
+    sf::RectangleShape rectangle;
+    rectangle.setSize(sf::Vector2f(50, 50));
+    rectangle.setFillColor(sf::Color::Green);
+
+    rectangles.push_back(rectangle);
+    // Initialisation des rectangles
+    if (rectTime < 5)
+        rectTime++;
+   
+    
+    switch (style)
+    {
+    case 1:
+        if (rectTime >= 5)
+        {
+            rectangle.setPosition(0, rand() % (window.getSize().y - 50));
+            rectangles.push_back(sf::RectangleShape(rectangle));
+            rectTime = 0; 
+        }
+        for (auto& rectangle : rectangles)
+        {
+            rectangle.move(5, 0); 
+        }
+        background.setFillColor(sf::Color::Blue);
+        break;
+
+    case 2:
+        if (rectTime >= 5)
+        {
+            rectangle.setPosition(window.getSize().x, rand() % (window.getSize().y - 50));
+            rectangles.push_back(sf::RectangleShape(rectangle));
+            rectTime = 0;
+        }
+        for (auto& rectangle : rectangles)
+        {
+            rectangle.move(-5, 0);
+        }
+        background.setFillColor(sf::Color::Magenta);
+        break;
+
+    case 3:
+        if (rectTime >= 5)
+        {
+            rectangle.setPosition(rand() % (window.getSize().x - 50), 0);
+            rectangles.push_back(sf::RectangleShape(rectangle));
+            rectTime = 0;
+        }
+        for (auto& rectangle : rectangles)
+        {
+            rectangle.move(0, 5);
+        }
+        background.setFillColor(sf::Color::Red);
+        break;
+
+    case 4:
+        if (rectTime >= 5)
+        {
+            rectangle.setPosition(rand() % (window.getSize().x - 50), window.getSize().y);
+            rectangles.push_back(sf::RectangleShape(rectangle));
+            rectTime = 0;
+        }
+        for (auto& rectangle : rectangles)
+        {
+            rectangle.move(0, -5);
+        }
+        background.setFillColor(sf::Color::White);
+        break;
+    }
+
+        // Gestion des touches
+        float speed = 200.0f * deltaTime.asSeconds();
+        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Up))
+        {
+            player.move(0.0f, -speed);
+        }
+        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Down))
+        {
+            player.move(0.0f, speed);
+        }
+        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Left))
+        {
+            player.move(-speed, 0.0f);
+        }
+        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Right))
+        {
+            player.move(speed, 0.0f);
         }
     }
 
-    // Gestion des touches
-    float speed = 200.0f * deltaTime.asSeconds();
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::Up))
-    {
-        player.move(0.0f, -speed);
-    }
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::Down))
-    {
-        player.move(0.0f, speed);
-    }
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::Left))
-    {
-        player.move(-speed, 0.0f);
-    }
-    if (sf::Keyboard::isKeyPressed(sf::Keyboard::Right))
-    {
-        player.move(speed, 0.0f);
-    }
-}
 
 void Game::render()
 {
-    window.clear();
     window.draw(background); // Dessine l'arrière-plan
-    window.draw(startArea); // Dessine la zone de départ
-    window.draw(finishArea); // Dessine la zone d'arrivée
-    for (const auto& wall : walls) // Dessine tous les murs
-    {
-        window.draw(wall);
-    }
-    player.draw(window);
+    player.draw(window); 
+	for (const auto& rectangle : rectangles) // Dessine tous les murs
+	{
+		window.draw(rectangle);
+	} 
+	
+
     window.display();
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Mettre à jour le temps
+   //remainingTime = timeLimit - gameClock.getElapsedTime();
+
+   //// Vérifier défaite (temps écoulé)
+   //if (remainingTime <= sf::Time::Zero) {
+   //    isGameOver = true;
+   //    return;
+   //}
+
+   // Déplacer le joueur (exemple avec touches ZQSD)
+   //float playerSpeed = 200.f * deltaTime.asSeconds();
+   //if (sf::Keyboard::isKeyPressed(sf::Keyboard::D)) {
+   //    player.move(playerSpeed, 0);
+   //    remainingDistance -= playerSpeed; // Décrémenter distance
+   //}
+   // ... (autres mouvements)
+
+   // Vérifier victoire (distance parcourue)
+   //if (remainingDistance <= 0) {
+   //    isGameOver = true;
+   //    // ... (gérer victoire)
+   //}
+
+
+   //=============================================================
+
+
 
 
 //==============================================================
