@@ -90,33 +90,68 @@ void Game::initializeMaze()
     Rectangles.push_back(rectangle);
 
 
-
+    
     switch (style)
     {
     case 1: // Labyrinthe 1
+    {
+        int compteur = 0;
+        float positionY = 15;
+        float positionX = 72.5;
 
+        while (compteur < 5) // Répéter pour 4 colonnes
+        {
+            for (int i = 0; i < 29; i++) // Ajouter 29 rectangles par colonne
+            {
+                Routes.push_back(createRectangle(positionX, positionY, 5, 10, sf::Color::White));
+                positionY += 20; // Espacement vertical entre les rectangles
+            }
 
+            // Passer à la colonne suivante
+            positionX += 150; // Décalage horizontal
+            positionY = 15;   // Réinitialiser la position verticale
+            compteur++;       // Incrémenter le compteur de colonnes
+        }
+        
         //pout le temp
-        mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100,60, sf::Color::Green));
+        mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Green));
 
-        mazeRectangles.push_back(createRectangle(0,0, 15, window.getSize().y, sf::Color::Green));
- 
+        mazeRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Green));
+
         mazeRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Green));
 
-        mazeRectangles.push_back(createRectangle(0, window.getSize().y-15, window.getSize().x, 15, sf::Color::Green));
+        mazeRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Green));
 
-        mazeRectangles.push_back(createRectangle(window.getSize().x-15,0, 15, window.getSize().y, sf::Color::Green));
+        mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Green));
 
-        mazeRectangles.push_back(createRectangle(150, 0, 15 , window.getSize().x - 300, sf::Color::Green));
+        mazeRectangles.push_back(createRectangle(150, 0, 15, window.getSize().x - 300, sf::Color::Green));
         mazeRectangles.push_back(createRectangle(300, 100, 15, window.getSize().y, sf::Color::Green));
 
         mazeRectangles.push_back(createRectangle(450, 0, 15, window.getSize().x - 300, sf::Color::Green));
 
         mazeRectangles.push_back(createRectangle(600, 100, 15, window.getSize().y, sf::Color::Green));
-       
-        break;
 
+        break;
+    }
     case 2: // Labyrinthe 2
+    {
+        int compteur = 0;
+        float positionY = 50;
+        float positionX = 15;
+
+        while (compteur < 6) // Répéter pour 4 colonnes
+        {
+            for (int i = 0; i < 40; i++) // Ajouter 29 rectangles par colonne
+            {
+                Routes.push_back(createRectangle(positionX, positionY, 10, 5, sf::Color::White));
+                positionX += 20; // Espacement vertical entre les rectangles
+            }
+
+            // Passer à la colonne suivante
+            positionY += 100; // Décalage horizontal
+            positionX = 15;   // Réinitialiser la position verticale
+            compteur++;       // Incrémenter le compteur de colonnes
+        }
         //Pour le temp
         mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Blue));
 
@@ -128,7 +163,7 @@ void Game::initializeMaze()
 
         mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Blue));
 
-        mazeRectangles.push_back(createRectangle(15, 100, window.getSize().x - 150,15 , sf::Color::Blue));
+        mazeRectangles.push_back(createRectangle(15, 100, window.getSize().x - 200, 15, sf::Color::Blue));
 
         mazeRectangles.push_back(createRectangle(150, 200, window.getSize().x - 165, 15, sf::Color::Blue));
 
@@ -137,13 +172,52 @@ void Game::initializeMaze()
         mazeRectangles.push_back(createRectangle(150, 400, window.getSize().x - 165, 15, sf::Color::Blue));
 
         mazeRectangles.push_back(createRectangle(15, 500, window.getSize().x - 150, 15, sf::Color::Blue));
-        
-        mazeRectangles.push_back(createRectangle(150, 600, window.getSize().x - 165, 15, sf::Color::Blue));
-        
-        break;
 
+        mazeRectangles.push_back(createRectangle(150, 600, window.getSize().x - 165, 15, sf::Color::Blue));
+
+        break;
+    }
 
     case 3: // Labyrinthe 3
+    {
+        int compteur = 0;
+        float positionY = 50;
+        float positionX = 15;
+
+        while (compteur < 6) // Répéter pour 4 colonnes
+        {
+            for (int i = 0; i < 20; i++) // Ajouter 29 rectangles par colonne
+            {
+                Routes.push_back(createRectangle(50, 15, 10, 5, sf::Color::White));
+                positionX += 20; // Espacement vertical entre les rectangles
+            }
+            for (int i = 0; i < 20; i++) // Ajouter 29 rectangles par colonne
+            {
+                Routes.push_back(createRectangle(250, 15, 10, 5, sf::Color::White));
+                positionX += 20; // Espacement vertical entre les rectangles
+            }
+            for (int i = 0; i < 20; i++) // Ajouter 29 rectangles par colonne
+            {
+                Routes.push_back(createRectangle(350, 15, 10, 5, sf::Color::White));
+                positionX += 20; // Espacement vertical entre les rectangles
+            }
+            for (int i = 0; i < 20; i++) // Ajouter 29 rectangles par colonne
+            {
+                Routes.push_back(createRectangle(450, 15, 10, 5, sf::Color::White));
+                positionX += 20; // Espacement vertical entre les rectangles
+            }
+            for (int i = 0; i < 20; i++) // Ajouter 29 rectangles par colonne
+            {
+                Routes.push_back(createRectangle(550, 15, 10, 5, sf::Color::White));
+                positionX += 20; // Espacement vertical entre les rectangles
+            }
+            //// Passer à la colonne suivante
+            //positionY += 200; // Décalage horizontal
+            //positionX = 15;   // Réinitialiser la position verticale
+            compteur++;       // Incrémenter le compteur de colonnes
+        }
+        
+      
         //Pour le temp
         mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Red));
 
@@ -155,14 +229,14 @@ void Game::initializeMaze()
 
         mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Red));
 
-        mazeRectangles.push_back(createRectangle(0, 100, window.getSize().x / 2 - 200,15 , sf::Color::Red));
+        mazeRectangles.push_back(createRectangle(0, 100, window.getSize().x / 2 - 200, 15, sf::Color::Red));
 
-        mazeRectangles.push_back(createRectangle(window.getSize().x / 2 - 200, 100,15, window.getSize().y -500, sf::Color::Red));
+        mazeRectangles.push_back(createRectangle(window.getSize().x / 2 - 200, 100, 15, window.getSize().y - 500, sf::Color::Red));
 
         mazeRectangles.push_back(createRectangle(window.getSize().x / 2, 0, 15, window.getSize().y - 100, sf::Color::Red));
 
-        mazeRectangles.push_back(createRectangle(150 ,285, window.getSize().x - 600,15, sf::Color::Red));
-        
+        mazeRectangles.push_back(createRectangle(150, 285, window.getSize().x - 600, 15, sf::Color::Red));
+
         mazeRectangles.push_back(createRectangle(0, 375, window.getSize().x - 600, 15, sf::Color::Red));
         mazeRectangles.push_back(createRectangle(150, 470, window.getSize().x - 600, 15, sf::Color::Red));
 
@@ -171,16 +245,24 @@ void Game::initializeMaze()
 
         //Gauche
         mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 185, 100, window.getSize().x / 2 - 200, 15, sf::Color::Red));
-        mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 185 , 100, 15, window.getSize().y - 500, sf::Color::Red));
-        mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 50 , 285, window.getSize().x - 600, 15, sf::Color::Red));
+        mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 185, 100, 15, window.getSize().y - 500, sf::Color::Red));
+        mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 50, 285, window.getSize().x - 600, 15, sf::Color::Red));
 
-        mazeRectangles.push_back(createRectangle(window.getSize().x /2 + 200 , 375, window.getSize().x - 600, 15, sf::Color::Red));
+        mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 200, 375, window.getSize().x - 600, 15, sf::Color::Red));
         mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 50, 470, window.getSize().x - 600, 15, sf::Color::Red));
-       
-        break;
 
+        break;
+    }
 
     case 4: // Labyrinthe 4
+    {
+        int i;
+        float positionY = 15;
+        for (i = 0; i < 29; i++)
+        {
+            Routes.push_back(createRectangle(72.5, positionY, 5, 10, sf::Color::White));
+            positionY += 20;
+        }
         //Pour le temp
         mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Yellow));
 
@@ -193,11 +275,11 @@ void Game::initializeMaze()
         mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Yellow));
 
         //Haut
-        mazeRectangles.push_back(createRectangle(0, window.getSize().y / 2, window.getSize().x - 150, 15 , sf::Color::Yellow));
-        mazeRectangles.push_back(createRectangle( 150, 0, 15 , window.getSize().y / 2 - 100, sf::Color::Yellow));
-        mazeRectangles.push_back(createRectangle(190, window.getSize().y / 2 - 115,100, 15, sf::Color::Yellow));
-        mazeRectangles.push_back(createRectangle(400, 100, 15, window.getSize().y / 2 - 150 , sf::Color::Yellow));
-        mazeRectangles.push_back(createRectangle(315, 100, window.getSize().x / 2 - 50  , 15, sf::Color::Yellow));
+        mazeRectangles.push_back(createRectangle(0, window.getSize().y / 2, window.getSize().x - 150, 15, sf::Color::Yellow));
+        mazeRectangles.push_back(createRectangle(150, 0, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
+        mazeRectangles.push_back(createRectangle(190, window.getSize().y / 2 - 115, 100, 15, sf::Color::Yellow));
+        mazeRectangles.push_back(createRectangle(400, 100, 15, window.getSize().y / 2 - 150, sf::Color::Yellow));
+        mazeRectangles.push_back(createRectangle(315, 100, window.getSize().x / 2 - 100, 15, sf::Color::Yellow));
 
         mazeRectangles.push_back(createRectangle(525, window.getSize().y / 2 - 115, window.getSize().x / 2 - 100, 15, sf::Color::Yellow));
 
@@ -209,9 +291,9 @@ void Game::initializeMaze()
 
         mazeRectangles.push_back(createRectangle(window.getSize().x - 525, window.getSize().y / 2 + 100, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
         mazeRectangles.push_back(createRectangle(window.getSize().x - 650, window.getSize().y / 2, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
-		
-    break;
 
+        break;
+    }
     }
 }
 
@@ -239,7 +321,7 @@ void Game::update(sf::Time deltaTime)
         if (isGameOver == 1)
          {
                 // Vérifie si 3 secondes se sont écoulées depuis la fin du jeu
-                if (endGameClock.getElapsedTime().asSeconds() >= 3.0f)
+                if (endGameClock.getElapsedTime().asSeconds() >= 1.5f)
                 {
                     window.close(); // Ferme la fenêtre après le délai
                 }
@@ -265,26 +347,36 @@ void Game::update(sf::Time deltaTime)
         if (sf::Keyboard::isKeyPressed(sf::Keyboard::Up))
         {
             player.move(0.0f, -speed);
+            player.setRotation(270.0f);
         }
         if (sf::Keyboard::isKeyPressed(sf::Keyboard::Down))
         {
             player.move(0.0f, speed);
+            player.setRotation(90.0f);
         }
         if (sf::Keyboard::isKeyPressed(sf::Keyboard::Left))
         {
             player.move(-speed, 0.0f);
+            player.setRotation(180.0f);
         }
         if (sf::Keyboard::isKeyPressed(sf::Keyboard::Right))
         {
             player.move(speed, 0.0f);
+            player.setRotation(0.0f);
         }
 }
 
 
 void Game::render()
 {
-	window.clear(sf::Color::Black);
-    player.draw(window); 
+	window.clear(sf::Color::Color(128,128,128));
+     
+    for (auto& route : Routes)
+    {
+        window.draw(route);
+    }
+
+
     for (const auto& rectangle : mazeRectangles) {
         window.draw(rectangle);
     }
@@ -310,10 +402,11 @@ void Game::render()
         window.display();
         return; // Ne pas dessiner le reste du jeu
     }
-    for (const auto& rectangle : Rectangles) {
+    /*for (const auto& rectangle : Rectangles) {
         window.draw(rectangle);
-    }
-    
+    }*/
+	
+    player.draw(window);
 	
 	
     window.display();

@@ -14,6 +14,7 @@ public:
     void draw(sf::RenderWindow& window);
     sf::FloatRect getGlobalBounds() const;
 	void setPosition(float x, float y);
+	void setRotation(float angle);
 };
 
 #endif

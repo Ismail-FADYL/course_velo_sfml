@@ -12,6 +12,7 @@ class Game
 private:
     sf::RenderWindow window;
     sf::Font font;
+    std::vector<sf::RectangleShape> Routes;
     std::vector<sf::RectangleShape> Rectangles;
     float rectTime;
     std::vector<sf::RectangleShape> mazeRectangles;

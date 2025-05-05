@@ -15,7 +15,7 @@ Player::Player()
     
     
     sprite.setTexture(texture);
-	sprite.setScale(0.3f, 0.3f);
+	sprite.setScale(0.15f, 0.15f);
 	
 }
 void Player::setPosition(float x, float y)
@@ -36,4 +36,9 @@ void Player::move(float offsetX, float offsetY)
 sf::FloatRect Player::getGlobalBounds() const
 {
 	return sprite.getGlobalBounds();
+}
+
+void Player::setRotation(float angle)
+{
+	sprite.setRotation(angle); // Applique la rotation au sprite
 }
