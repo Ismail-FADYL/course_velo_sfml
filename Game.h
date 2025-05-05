@@ -12,11 +12,18 @@ class Game
 private:
     sf::RenderWindow window;
     sf::Font font;
-    sf::RectangleShape background; 
-    int rectTime;
-    std::vector<sf::RectangleShape> rectangles;
+    std::vector<sf::RectangleShape> Rectangles;
+    float rectTime;
+    std::vector<sf::RectangleShape> mazeRectangles;
+	sf::RectangleShape createRectangle(float x, float y, float width, float height, const sf::Color& color);
     Player player;
 	int style; 
+	int collisionCount;
+
+    sf::Time remainingTime; // Temps restant
+    sf::Clock gameClock;    // Horloge pour mesurer le temps écoulé
+    int isGameOver;
+    sf::Clock endGameClock;
 public:
     Game(int style);
     ~Game();
@@ -24,6 +31,8 @@ public:
     void processEvents(); 
     void update(sf::Time deltaTime); 
     void render();
+	void initializeMaze();
+	void Collision();
 };
 
 #endif

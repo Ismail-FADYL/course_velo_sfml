@@ -12,6 +12,8 @@ public:
     Player();
     void move(float offsetX, float offsetY);
     void draw(sf::RenderWindow& window);
+    sf::FloatRect getGlobalBounds() const;
+	void setPosition(float x, float y);
 };
 
 #endif
