@@ -15,9 +15,10 @@ About::About(float width, float height)
     aboutText.setCharacterSize(24);
     aboutText.setFillColor(sf::Color::White);
     aboutText.setString("A propos du jeu:\n" 
-        "Ce jeu de course à vélo est conçu pour tester\n"
-        "vos compétences en évitant les obstacles\n"
-        "et en terminant dans le temps imparti.\n" 
+        "Ce jeu de course a velo est concu pour tester\n"
+        "vos competences en evitant les obstacles\n"
+        "et en terminant dans le temps imparti.\n"
+        "Pour retourner a la menu principle taper Esc.\n" 
         "Amusez-vous bien !");
     aboutText.setPosition(width / 2 - aboutText.getGlobalBounds().width / 2, height / 4);
 }
