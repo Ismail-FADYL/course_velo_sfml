@@ -27,13 +27,7 @@
     <ClCompile Include="Player.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
-    <ClCompile Include="Road.cpp">
-      <Filter>Fichiers sources</Filter>
-    </ClCompile>
     <ClCompile Include="Style.cpp">
-      <Filter>Fichiers sources</Filter>
-    </ClCompile>
-    <ClCompile Include="Collision.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
     <ClCompile Include="About.cpp">
@@ -50,13 +44,7 @@
     <ClInclude Include="Player.h">
       <Filter>Fichiers sources</Filter>
     </ClInclude>
-    <ClInclude Include="Road.h">
-      <Filter>Fichiers sources</Filter>
-    </ClInclude>
     <ClInclude Include="Style.h">
-      <Filter>Fichiers sources</Filter>
-    </ClInclude>
-    <ClInclude Include="Collision.h">
       <Filter>Fichiers sources</Filter>
     </ClInclude>
     <ClInclude Include="About.h">
