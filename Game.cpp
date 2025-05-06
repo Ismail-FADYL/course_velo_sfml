@@ -320,12 +320,7 @@ void Game::initializeMaze()
             compteur++;       // Incrémenter le compteur de colonnes
         }
          
-        std::vector<float> positionsX = { 37.5f, 112.5f, 187.5f, 262.5f, 337.5f,412.5f,487.5f,562.5,637.5f,712.5 };
-
-        // Appeler generateCircles pour chaque position X
-        for (float x : positionsX) {
-            generateCircles(x, window.getSize().y, -100.0f, 0, sf::seconds(0.02f));
-        }
+        
 
         //Pour le temp
         mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Blue));
@@ -498,12 +493,7 @@ void Game::initializeMaze()
        
         
         //========================================================================
-        std::vector<float> positionsH = { 37.5f, 150.5f, 220.5f, 312.5f, 380.5f,440.5f,500.5f,562.5,637.5f,712.5 };
-
-        // Appeler generateCircles pour chaque position X
-        for (float x : positionsH) {
-            generateCircles(x, window.getSize().y, -100.0f, 0, sf::seconds(0.02f));
-        }
+        
        
 		//========================================================================
       

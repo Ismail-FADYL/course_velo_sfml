@@ -5,7 +5,7 @@ Player::Player()
 {
     try
     {
-        texture.loadFromFile("Fenetre/Velo.png");
+        texture.loadFromFile("Fenetre/IImage.jpeg");
 	}
 	catch (const std::exception& e)
 	{
