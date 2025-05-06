@@ -33,6 +33,8 @@ private:
     sf::Clock gameClock;    // Horloge pour mesurer le temps écoulé
     int isGameOver;
     sf::Clock endGameClock;
+    void generateCircles(float x, float y, float moveSpeedY, float deplacement, sf::Time deltaTime);
+
 public:
     Game(int style);
     ~Game();

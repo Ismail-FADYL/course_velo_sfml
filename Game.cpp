@@ -33,7 +33,7 @@ Game::Game(int style) : window(sf::VideoMode(800, 600), "Jeu de course à vélo", 
 void Game::Collision()
 {
        for (auto& mazeRectangle : mazeRectangles)
-    {
+        {
         if (player.getGlobalBounds().intersects(mazeRectangle.getGlobalBounds()))
         {
             std::cout << "Collision avec un mur du labyrinthe ! : " << collisionCount << std::endl;
@@ -48,7 +48,22 @@ void Game::Collision()
 		}
 		
 		
-    }
+        }
+	   for (auto& circle : Circle)
+	   {
+           if (player.getGlobalBounds().intersects(circle.getGlobalBounds()))
+           {
+               std::cout << "Collision avec un cercle ! : " << collisionCount << std::endl;
+			   player.setPosition(60, 60); // Réinitialiser la position du joueur
+               collisionCount++;
+               if (collisionCount >= 5)
+               {
+                   isGameOver = 1; // Marquer la fin du jeu
+                   endGameClock.restart(); // Redémarrer l'horloge pour mesurer le délai
+               }
+               break;
+           }
+       }
 }
 
 Game::~Game()
@@ -92,15 +107,46 @@ sf::RectangleShape Game::createRectangle(float x, float y, float width, float he
    return rectangle;  
 }
 
-void Game::initializeMaze()
+
+void Game::generateCircles(float x, float y, float moveSpeedY,float deplacement, sf::Time deltaTime)
 {
-    // Initialisation des rectangles (appelée une seule fois)
-    sf::CircleShape circle;
-    circle.setRadius(10);
-    circle.setFillColor(sf::Color::Green);
-    Circle.push_back(circle);
+    // Créer un cercle toutes les 0.6 secondes
+    rectTime += deltaTime.asSeconds();
+    if (rectTime >= 1.2f) {
+        // Créer un cercle à la position spécifiée
+        sf::CircleShape circle;
+        circle.setRadius(10); // Rayon du cercle
+        circle.setFillColor(sf::Color::Green); // Couleur du cercle
+        circle.setPosition(x, y); // Position initiale
+        Circle.push_back(circle);
+
+        rectTime = 0.0f; // Réinitialiser le temps
+    }
+
+    // Déplacer les cercles
+    for (auto& circle : Circle) {
+        circle.move(deplacement, moveSpeedY * deltaTime.asSeconds()); // Déplacement vertical
+    }
+
+    // Supprimer les cercles qui sortent de l'écran
+    Circle.erase(std::remove_if(Circle.begin(), Circle.end(),
+        [](const sf::CircleShape& circle) {
+            return circle.getPosition().y + circle.getRadius() * 2 < 0 || // Si le cercle sort par le haut
+                circle.getPosition().y > 600; // Si le cercle sort par le bas (fenêtre de 600px de hauteur)
+        }),
+        Circle.end());
+}
 
 
+
+
+
+
+
+
+
+void Game::initializeMaze()
+{   
     
     switch (style)
     {
@@ -168,6 +214,15 @@ void Game::initializeMaze()
 		//Le rectangle de victoire
 		Victoire.push_back(createRectangle(window.getSize().x - 185, window.getSize().y - 55, 170, 40, sf::Color::White));
         
+        // Liste des positions X pour les cercles
+        std::vector<float> positionsX = { 37.5f, 112.5f, 187.5f, 262.5f, 337.5f,412.5f,487.5f,562.5,637.5f,712.5};
+
+        // Appeler generateCircles pour chaque position X
+        for (float x : positionsX) {
+            generateCircles(x, window.getSize().y, -100.0f, 0, sf::seconds(0.02f));
+        }
+
+
         //pout le temp
         mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Green));
 
@@ -185,6 +240,7 @@ void Game::initializeMaze()
         mazeRectangles.push_back(createRectangle(450, 0, 15, window.getSize().x - 300, sf::Color::Green));
 
         mazeRectangles.push_back(createRectangle(600, 100, 15, window.getSize().y, sf::Color::Green));
+
 
         break;
     }
@@ -264,7 +320,12 @@ void Game::initializeMaze()
             compteur++;       // Incrémenter le compteur de colonnes
         }
          
+        std::vector<float> positionsX = { 37.5f, 112.5f, 187.5f, 262.5f, 337.5f,412.5f,487.5f,562.5,637.5f,712.5 };
 
+        // Appeler generateCircles pour chaque position X
+        for (float x : positionsX) {
+            generateCircles(x, window.getSize().y, -100.0f, 0, sf::seconds(0.02f));
+        }
 
         //Pour le temp
         mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Blue));
@@ -436,7 +497,15 @@ void Game::initializeMaze()
             
        
         
-        
+        //========================================================================
+        std::vector<float> positionsH = { 37.5f, 150.5f, 220.5f, 312.5f, 380.5f,440.5f,500.5f,562.5,637.5f,712.5 };
+
+        // Appeler generateCircles pour chaque position X
+        for (float x : positionsH) {
+            generateCircles(x, window.getSize().y, -100.0f, 0, sf::seconds(0.02f));
+        }
+       
+		//========================================================================
       
         //Pour le temp
         mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Red));
@@ -622,6 +691,15 @@ void Game::initializeMaze()
             ++compteur;
 
         }
+		//====================================================================
+        std::vector<float> positionsX = { 37.5f, 112.5f, 187.5f, 262.5f, 337.5f,412.5f,487.5f,562.5,637.5f,712.5 };
+
+        // Appeler generateCircles pour chaque position X
+        for (float x : positionsX) {
+            generateCircles(x, window.getSize().y, -100.0f, 0, sf::seconds(0.02f));
+        }
+
+		//====================================================================
 
        
         //Pour le temp
@@ -663,21 +741,8 @@ void Game::initializeMaze()
 
 void Game::update(sf::Time deltaTime)
 {
-
-        rectTime += deltaTime.asSeconds();
-        if (rectTime >= 0.5f) {
-            sf::CircleShape circle;
-            circle.setRadius(10);
-            circle.setFillColor(sf::Color::Black);
-            circle.setPosition(static_cast<float>(std::rand() % (window.getSize().x - 50)), 0.0f);
-            Circle.push_back(circle);
-            rectTime = 0.0f;
-        }
-        // Déplacement des rectangles
-        for (auto& circle : Circle) {
-            circle.move(0, 500.0f * deltaTime.asSeconds());
-        }
        
+
         if (isGameOver == 1)
          {
                 // Vérifie si 3 secondes se sont écoulées depuis la fin du jeu
