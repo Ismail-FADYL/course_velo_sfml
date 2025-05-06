@@ -13,7 +13,15 @@ private:
     sf::RenderWindow window;
     sf::Font font;
     std::vector<sf::RectangleShape> Routes;
-    std::vector<sf::RectangleShape> Rectangles;
+    std::vector<sf::CircleShape> Circle;
+    std::vector<sf::RectangleShape> Victoire;
+
+    sf::Texture backgroundTexture1;
+	sf::Texture backgroundTexture2;
+	sf::Texture backgroundTexture3;
+	sf::Texture backgroundTexture4;
+    sf::Sprite backgroundSprite;
+
     float rectTime;
     std::vector<sf::RectangleShape> mazeRectangles;
 	sf::RectangleShape createRectangle(float x, float y, float width, float height, const sf::Color& color);

@@ -15,7 +15,7 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
     }
     try
     {
-        backgroundTexture.loadFromFile("Fenetre/ArrierePlan.jpg");
+        backgroundTexture.loadFromFile("Fenetre/Menu.jpeg");
     }
     catch (const std::exception& e)
     {
@@ -34,9 +34,9 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
 
 
     titleText.setFont(font);
-    titleText.setString("Course_a_Velo");
+    titleText.setString("Course a Velo");
     titleText.setCharacterSize(100);
-    titleText.setFillColor(sf::Color::Black);
+    titleText.setFillColor(sf::Color::White);
 	titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, height * 0.1);  //pour centrer les trois menu
 
     // Initialiser les options du menu
@@ -47,9 +47,9 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
         sf::Text text;
         text.setFont(font);
         text.setString(options[i]);
-        text.setCharacterSize(30);
+        text.setCharacterSize(40);
         text.setFillColor(i == 0 ? sf::Color::Red : sf::Color::Black);
-        text.setPosition(width / 2 - text.getGlobalBounds().width / 2, height * 0.7f + i * 45);
+        text.setPosition(width / 4 - text.getGlobalBounds().width / 2, height * 0.4f + i * 45);
         menuOptions.push_back(text);
     }
 }

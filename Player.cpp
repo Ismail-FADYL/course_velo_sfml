@@ -16,6 +16,8 @@ Player::Player()
     
     sprite.setTexture(texture);
 	sprite.setScale(0.15f, 0.15f);
+	sf::Vector2u textureSize = texture.getSize();
+	sprite.setOrigin(textureSize.x / 2.0f, textureSize.y / 2.0f);
 	
 }
 void Player::setPosition(float x, float y)
@@ -41,4 +43,8 @@ sf::FloatRect Player::getGlobalBounds() const
 void Player::setRotation(float angle)
 {
 	sprite.setRotation(angle); // Applique la rotation au sprite
+}
+void Player::setScale(float x, float y)
+{
+	sprite.setScale(x, y); // Applique l'échelle au sprite
 }

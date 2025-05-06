@@ -15,6 +15,7 @@ public:
     sf::FloatRect getGlobalBounds() const;
 	void setPosition(float x, float y);
 	void setRotation(float angle);
+	void setScale(float x, float y);
 };
 
 #endif

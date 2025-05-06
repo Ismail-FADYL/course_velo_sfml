@@ -16,19 +16,19 @@ Style::Style(float width, float height) : selectedOptionIndex(0)
     // Configurer le titre
     titleText.setFont(font);
     titleText.setString("Choisissez le style de jeu");
-    titleText.setCharacterSize(30);
+    titleText.setCharacterSize(50);
     titleText.setFillColor(sf::Color::White);
-    titleText.setPosition(width / 2 - 150, 50);
+    titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, 50);
 
     // Configurer les options
-    std::string labels[] = { "Gauche->Droite", "Droite->Gauche", "Haut->Bas","Bas->Haut"};
+    std::string labels[] = { "Style 1", "Style 2", "Style 3","Style 4"};
     for (int i = 0; i < 4; ++i) {
         sf::Text option;
         option.setFont(font);
         option.setString(labels[i]);
-        option.setCharacterSize(24);
+        option.setCharacterSize(40);
         option.setFillColor(i == 0 ? sf::Color::Red : sf::Color::White);
-        option.setPosition(width / 2 - 100, 150 + i * 50);
+        option.setPosition(width / 2 - option.getGlobalBounds().width / 2, height *0.3  + i * 60);
         options.push_back(option);
     }
 }
@@ -74,7 +74,9 @@ int Style::display(sf::RenderWindow& window) {
         // Afficher le menu
         window.clear(sf::Color::Black);
         window.draw(titleText);
-        for (const auto& option : options) {
+        for (const auto& option : options) 
+        {
+
             window.draw(option);
         }
         window.display();
