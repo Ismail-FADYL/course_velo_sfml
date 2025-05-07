@@ -2,17 +2,8 @@
 #include <iostream>
 
 
-Style::Style(float width, float height) : selectedOptionIndex(0)
+Style::Style(float width, float height, sf::Font& font) : selectedOptionIndex(0) , font(font)
 {
-    try
-    {
-        font.loadFromFile("ComicRelief-Regular.ttf");
-    }
-    catch (const std::exception& e)
-    {
-        std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
-    }
-
     // Configurer le titre
     titleText.setFont(font);
     titleText.setString("Choisissez le style de jeu");

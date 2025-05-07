@@ -1,17 +1,8 @@
 #include "Menu.h"
 #include <iostream>
-#include <cmath>
 
-Menu::Menu(float width, float height): selectedOptionIndex(0)
+Menu::Menu(float width, float height, sf::Font& font) : selectedOptionIndex(0), font(font)
 {
-    try
-    {
-        font.loadFromFile("ComicRelief-Regular.ttf");
-    }
-	catch (const std::exception& e)
-    {
-		std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
-    }
     try
     {
         backgroundTexture.loadFromFile("Fenetre/Menu.png");

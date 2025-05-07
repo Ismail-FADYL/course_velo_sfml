@@ -1,9 +1,7 @@
 #ifndef GAME_H
 #define GAME_H
 #include "Player.h"
-
 #include <SFML/Graphics.hpp>
-
 #include <iostream>
 #include <vector>
 

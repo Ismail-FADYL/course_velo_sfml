@@ -1,16 +1,8 @@
 #include "About.h"
 #include <iostream>
 
-About::About(float width, float height)
+About::About(float width, float height, sf::Font& font) : font(font)
 {
-    try
-    {
-        font.loadFromFile("ComicRelief-Regular.ttf");
-    }
-    catch (const std::exception& e)
-    {
-        std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
-    }
     titleText.setFont(font);
 	titleText.setCharacterSize(30);
 	titleText.setFillColor(sf::Color::White);
@@ -27,9 +19,9 @@ About::About(float width, float height)
         "dans le temps imparti.\n\n"
         " * Pour lancer le jeu, cliquez sur le bouton \"Jouer\".\n"
         " * Pour changer le style de jeu, cliquez sur le bouton \"Styles\".\n"
-        " * Pour toute question, contactez-nous à : \n \ti.fadyl5695@uca.ac.ma || a.ettoumi8595@uca.ac.ma \n"
         " * Pour quitter le jeu, cliquez sur le bouton \"Quitter\".\n"
-        " * Pour revenir au menu principal, appuyez sur Échap.\n\n"
+        " * Pour revenir au menu principal, appuyez sur Échap.\n"
+        " * Pour toute question, contactez-nous à : \n \ti.fadyl5695@uca.ac.ma || a.ettoumi8595@uca.ac.ma \n\n"
         "Amusez-vous bien !\n\n"
 		"Développé par :\n"
         "1. FADYL Ismail\n"

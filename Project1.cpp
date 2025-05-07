@@ -1,6 +1,3 @@
-#include <SFML/Graphics.hpp>
-#include <SFML/Window.hpp>
-#include <SFML/System.hpp>
 #include <iostream>
 #include "Game.h"
 #include "Menu.h"
@@ -9,14 +6,26 @@
 
 int main()
 {
+    sf::Font font;
+    try
+    {
+        font.loadFromFile("ComicRelief-Regular.ttf");
+    }
+    catch (const std::exception& e)
+    {
+        std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
+        return -1;
+    }
+
+
 	int selectedStyle = 1;
     const float windowWidth = 800.0f;
     const float windowHeight = 600.0f;
     sf::RenderWindow window(sf::VideoMode(windowWidth, windowHeight), "Jeu de course");
     window.setFramerateLimit(60);
-    Menu menu(windowWidth, windowHeight);
-    About about(windowWidth, windowHeight);
-    Style styleMenu(windowWidth, windowHeight);
+    Menu menu(windowWidth, windowHeight,font);
+    About about(windowWidth, windowHeight,font);
+    Style styleMenu(windowWidth, windowHeight,font);
 
     std::vector<std::string> options = { "MENU","STYLE", "PLAY", "ABOUT", "EXIT"};
      std::string currentState = "MENU";
