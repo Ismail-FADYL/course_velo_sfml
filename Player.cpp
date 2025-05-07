@@ -13,10 +13,14 @@ Player::Player()
 
 	}    
     sprite.setTexture(texture);
-	sprite.setScale(0.2f, 0.2f);
+	sprite.setScale(0.23f, 0.23f);
 	sf::Vector2u textureSize = texture.getSize();
 	sprite.setOrigin(textureSize.x / 2, textureSize.y / 2);
 }
+
+
+
+
 void Player::setPosition(float x, float y)
 {
 	sprite.setPosition(x, y);

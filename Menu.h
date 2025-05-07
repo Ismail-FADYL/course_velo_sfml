@@ -7,8 +7,6 @@
 class Menu  
 {  
 private:  
-	//float width, height;
-	sf::RenderWindow window;
    sf::Font font;  
    sf::Texture backgroundTexture;  
    sf::Sprite background;  

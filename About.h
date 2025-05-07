@@ -8,6 +8,7 @@ class About
 {
 private:
     sf::Font font;
+	sf::Text titleText;
     sf::Text aboutText;
 public:
     About(float width, float height);

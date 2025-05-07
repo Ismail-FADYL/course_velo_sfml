@@ -14,7 +14,7 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
     }
     try
     {
-        backgroundTexture.loadFromFile("Fenetre/Menu.jpeg");
+        backgroundTexture.loadFromFile("Fenetre/capture2.png");
     }
     catch (const std::exception& e)
     {
@@ -33,9 +33,9 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
     titleText.setCharacterSize(100);
 	titleText.setStyle(sf::Text::Bold);
     titleText.setFillColor(sf::Color::White);
-	titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, height * 0.1);
+	titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, height * 0.06);
 
-    std::vector<std::string> options = { "Jouer","Style", "A propos", "Quitter" };
+    std::vector<std::string> options = { "Jouer","Styles", "A propos", "Quitter" };
     int i;
     for ( i = 0; i < options.size(); ++i)
     {
@@ -44,7 +44,7 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
         text.setString(options[i]);
         text.setCharacterSize(60);
         text.setFillColor(i == 0 ? sf::Color::Red : sf::Color::White);
-        text.setPosition(width / 4 - text.getGlobalBounds().width / 2, height * 0.4f + i * 70);
+        text.setPosition(width / 4 - text.getGlobalBounds().width / 2, height * 0.3f + i * 70);
         menuOptions.push_back(text);
     }
 }

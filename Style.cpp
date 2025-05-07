@@ -16,7 +16,7 @@ Style::Style(float width, float height) : selectedOptionIndex(0)
     // Configurer le titre
     titleText.setFont(font);
     titleText.setString("Choisissez le style de jeu");
-    titleText.setCharacterSize(50);
+    titleText.setCharacterSize(35);
     titleText.setFillColor(sf::Color::White);
     titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, 50);
 
@@ -32,6 +32,7 @@ Style::Style(float width, float height) : selectedOptionIndex(0)
         options.push_back(option);
     }
 }
+
 
 void Style::moveUp() 
 {

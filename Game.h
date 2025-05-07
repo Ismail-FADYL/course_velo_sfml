@@ -21,7 +21,7 @@ private:
 	sf::Texture backgroundTexture4;
     sf::Sprite backgroundSprite;
     float rectTime;
-    std::vector<sf::RectangleShape> mazeRectangles;
+    std::vector<sf::RectangleShape> mesRectangles;
 	sf::RectangleShape createRectangle(float x, float y, float width, float height, const sf::Color& color);
     Player player;
 	int style; 

@@ -22,7 +22,7 @@ Game::Game(int style) : window(sf::VideoMode(WIDTH, HEIGHT ), "Jeu de course", s
         backgroundTexture1.loadFromFile("Fenetre/style1.jpeg");
         backgroundTexture2.loadFromFile("Fenetre/style2.jpeg");
         backgroundTexture3.loadFromFile("Fenetre/style3.jpeg");
-        backgroundTexture4.loadFromFile("Fenetre/Style4.png");
+        backgroundTexture4.loadFromFile("Fenetre/style4.jpeg");
     }
     catch (const std::exception& e) {
         std::cerr << "Erreur de chargement des images de fond : " << e.what() << std::endl;
@@ -31,9 +31,9 @@ Game::Game(int style) : window(sf::VideoMode(WIDTH, HEIGHT ), "Jeu de course", s
 
 void Game::Collision()
 {
-       for (auto& mazeRectangle : mazeRectangles)
+       for (auto& mesRectangle : mesRectangles)
        {
-            if (player.getGlobalBounds().intersects(mazeRectangle.getGlobalBounds()))
+            if (player.getGlobalBounds().intersects(mesRectangle.getGlobalBounds()))
             {
                 std::cout << "Collision avec un mur du labyrinthe ! : " << collisionCount << std::endl;
                 collisionCount++;
@@ -64,10 +64,11 @@ void Game::Collision()
 }
 
 Game::~Game()
-{    
-    mazeRectangles.erase(mazeRectangles.begin(), mazeRectangles.end());
-    Circle.erase(Circle.begin(), Circle.end());
-    Victoire.erase(Victoire.begin(), Victoire.end());
+{
+    mesRectangles.clear();
+    Circle.clear();
+    Victoire.clear();
+    Routes.clear();
 }
 
 
@@ -192,16 +193,16 @@ void Game::lesStyles()
             for (float x : positionsX) {
                 generateCircles(x, window.getSize().y - 20, -100.0f, 0, sf::seconds(0.006f));
             }
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Green));//L Temp
+            mesRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Green));//L Temp
 
-            mazeRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Green));
-            mazeRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Green));
-            mazeRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Green));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Green));
-            mazeRectangles.push_back(createRectangle(150, 0, 15, window.getSize().x - 300, sf::Color::Green));
-            mazeRectangles.push_back(createRectangle(300, 100, 15, window.getSize().y, sf::Color::Green));
-            mazeRectangles.push_back(createRectangle(450, 0, 15, window.getSize().x - 300, sf::Color::Green));
-            mazeRectangles.push_back(createRectangle(600, 100, 15, window.getSize().y, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(150, 0, 15, window.getSize().x - 300, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(300, 100, 15, window.getSize().y, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(450, 0, 15, window.getSize().x - 300, sf::Color::Green));
+            mesRectangles.push_back(createRectangle(600, 100, 15, window.getSize().y, sf::Color::Green));
             break;
         }
         case 2: // Labyrinthe 2
@@ -280,19 +281,19 @@ void Game::lesStyles()
                 generateCircles(x, window.getSize().y - 20, -100.0f, 0, sf::seconds(0.009f));
             }
         
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Blue));//le temp
+            mesRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Blue));//le temp
             Victoire.push_back(createRectangle(15, window.getSize().y - 85, 40, 70, sf::Color::White));//Pour le rectangle de victoire
 
-            mazeRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(15, 100, window.getSize().x - 200, 15, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(150, 200, window.getSize().x - 165, 15, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(15, 300, window.getSize().x - 150, 15, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(150, 400, window.getSize().x - 165, 15, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(15, 500, window.getSize().x - 150, 15, sf::Color::Blue));
-            mazeRectangles.push_back(createRectangle(150, 600, window.getSize().x - 165, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(15, 100, window.getSize().x - 200, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(150, 200, window.getSize().x - 165, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(15, 300, window.getSize().x - 150, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(150, 400, window.getSize().x - 165, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(15, 500, window.getSize().x - 150, 15, sf::Color::Blue));
+            mesRectangles.push_back(createRectangle(150, 600, window.getSize().x - 165, 15, sf::Color::Blue));
             break;
         }
 
@@ -426,25 +427,25 @@ void Game::lesStyles()
             }
 		
 
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Red));//le temp
+            mesRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Red));//le temp
 		    Victoire.push_back(createRectangle(window.getSize().x - 100,15, 85, 85, sf::Color::White));		//Pour le rectangle de victoire
 
-            mazeRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(0, 100, window.getSize().x / 2 - 200, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(window.getSize().x / 2 - 200, 100, 15, window.getSize().y - 500, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(window.getSize().x / 2, 0, 15, window.getSize().y - 100, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(150, 285, window.getSize().x - 600, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(0, 375, window.getSize().x - 600, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(150, 470, window.getSize().x - 600, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(0, 100, window.getSize().x / 2 - 200, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x / 2 - 200, 100, 15, window.getSize().y - 500, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x / 2, 0, 15, window.getSize().y - 100, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(150, 285, window.getSize().x - 600, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(0, 375, window.getSize().x - 600, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(150, 470, window.getSize().x - 600, 15, sf::Color::Red));
             //Gauche
-            mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 185, 100, window.getSize().x / 2 - 200, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 185, 100, 15, window.getSize().y - 500, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 50, 285, window.getSize().x - 600, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 200, 375, window.getSize().x - 600, 15, sf::Color::Red));
-            mazeRectangles.push_back(createRectangle(window.getSize().x / 2 + 50, 470, window.getSize().x - 600, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x / 2 + 185, 100, window.getSize().x / 2 - 200, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x / 2 + 185, 100, 15, window.getSize().y - 500, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x / 2 + 50, 285, window.getSize().x - 600, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x / 2 + 200, 375, window.getSize().x - 600, 15, sf::Color::Red));
+            mesRectangles.push_back(createRectangle(window.getSize().x / 2 + 50, 470, window.getSize().x - 600, 15, sf::Color::Red));
             break;
         }
 
@@ -584,26 +585,26 @@ void Game::lesStyles()
                 generateCircles(x, window.getSize().y - 20, -100.0f, 0, sf::seconds(0.006f));
             }
 
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Yellow));// le temp
+            mesRectangles.push_back(createRectangle(window.getSize().x - 75, 0, 100, 60, sf::Color::Yellow));// le temp
 		    Victoire.push_back(createRectangle(15, window.getSize().y / 2 + 15, 150, 40, sf::Color::White));//Pour le rectangle de victoire
 
-            mazeRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(0, 0, 15, window.getSize().y, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(0, 0, window.getSize().x, 15, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(0, window.getSize().y - 15, window.getSize().x, 15, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 15, 0, 15, window.getSize().y, sf::Color::Yellow));
             //Haut
-            mazeRectangles.push_back(createRectangle(0, window.getSize().y / 2, window.getSize().x - 150, 15, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(150, 0, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(190, window.getSize().y / 2 - 115, 100, 15, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(400, 100, 15, window.getSize().y / 2 - 150, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(315, 100, window.getSize().x / 2 - 100, 15, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(525, window.getSize().y / 2 - 115, window.getSize().x / 2 - 100, 15, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(0, window.getSize().y / 2, window.getSize().x - 150, 15, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(150, 0, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(190, window.getSize().y / 2 - 115, 100, 15, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(400, 100, 15, window.getSize().y / 2 - 150, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(315, 100, window.getSize().x / 2 - 100, 15, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(525, window.getSize().y / 2 - 115, window.getSize().x / 2 - 100, 15, sf::Color::Yellow));
             //Bas
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 150, window.getSize().y / 2, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 275, window.getSize().y / 2 + 100, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 400, window.getSize().y / 2, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 525, window.getSize().y / 2 + 100, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
-            mazeRectangles.push_back(createRectangle(window.getSize().x - 650, window.getSize().y / 2, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 150, window.getSize().y / 2, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 275, window.getSize().y / 2 + 100, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 400, window.getSize().y / 2, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 525, window.getSize().y / 2 + 100, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
+            mesRectangles.push_back(createRectangle(window.getSize().x - 650, window.getSize().y / 2, 15, window.getSize().y / 2 - 100, sf::Color::Yellow));
             break;
         }
     }
@@ -669,13 +670,13 @@ void Game::update(sf::Time deltaTime)
         {
             player.move(-speed, 0.0f);
             player.setRotation(0.0f); // Pas de rotation
-            player.setScale(-0.2f, 0.2f); // Inverser horizontalement
+            player.setScale(-0.23f, 0.23f); // Inverser horizontalement
         }
         if (sf::Keyboard::isKeyPressed(sf::Keyboard::Right))
         {
             player.move(speed, 0.0f);
             player.setRotation(0.0f);
-            player.setScale(0.2f, 0.2f);
+            player.setScale(0.23f, 0.23f);
         }
         Collision();
 		victoire();
@@ -693,7 +694,7 @@ void Game::render()
     {
         window.draw(rectangle);
     }
-    for (const auto& rectangle : mazeRectangles) 
+    for (const auto& rectangle : mesRectangles) 
     {
         window.draw(rectangle);
     }
@@ -730,7 +731,7 @@ void Game::render()
         sf::Text tempFin;
         tempFin.setFont(font);
         tempFin.setString("Temps écoulé !! Fin du jeu");
-        tempFin.setCharacterSize(70);
+        tempFin.setCharacterSize(55);
         tempFin.setFillColor(sf::Color::Black);
         tempFin.setPosition(WIDTH / 2 - tempFin.getGlobalBounds().width / 2, window.getSize().y / 2 - 50);
         window.draw(tempFin);

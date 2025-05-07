@@ -7,10 +7,6 @@
 
 class Style
 {
-public:
-    Style(float width, float height);
-    int display(sf::RenderWindow& window); 
-
 private:
     sf::Font font;
     sf::Text titleText;
@@ -18,6 +14,10 @@ private:
     int selectedOptionIndex;
     void moveUp();
     void moveDown();
+public:
+    Style(float width, float height);
+    int display(sf::RenderWindow& window);
+
 };
 
 #endif
