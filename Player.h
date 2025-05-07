@@ -13,9 +13,10 @@ public:
     void move(float offsetX, float offsetY);
     void draw(sf::RenderWindow& window);
     sf::FloatRect getGlobalBounds() const;
-	void setPosition(float x, float y);
-	void setRotation(float angle);
-	void setScale(float x, float y);
+    void setPosition(float x, float y);
+    void setRotation(float angle);
+    void setScale(float x, float y);
+    sf::Vector2f getPosition() const;
 };
 
 #endif

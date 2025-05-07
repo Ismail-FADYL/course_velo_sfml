@@ -1,2 +1,617 @@
-﻿  About.cpp
-LINK : fatal error LNK1168: impossible d'ouvrir D:\ProjectC++\Project1\x64\Debug\Project1.exe pour écrire
+﻿  Game.cpp
+D:\ProjectC++\Project1\Project1\Game.cpp(174,44): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(174,44): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(174,44): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(174,44): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(174,44): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(188,87): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(188,87): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(188,87): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(188,87): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(188,87): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(188,61): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(188,61): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(188,61): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(188,61): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(188,61): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(193,55): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(193,55): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(193,55): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(193,55): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(193,55): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(195,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(195,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(195,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(195,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(195,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(197,80): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(197,80): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(197,80): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(197,80): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(197,80): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(198,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(198,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(198,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(198,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(198,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(199,98): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(199,98): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(199,98): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(199,98): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(199,98): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(199,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(199,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(199,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(199,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(199,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(200,102): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(200,102): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(200,102): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(200,102): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(200,102): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(200,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(200,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(200,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(200,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(200,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(201,85): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(201,85): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(201,85): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(201,85): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(201,85): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(202,84): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(202,84): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(202,84): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(202,84): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(202,84): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(203,85): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(203,85): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(203,85): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(203,85): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(203,85): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(204,84): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(204,84): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(204,84): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(204,84): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(204,84): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(260,71): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(260,71): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(260,71): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(260,71): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(260,71): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(265,44): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(265,44): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(265,44): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(265,44): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(265,44): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(280,55): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(280,55): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(280,55): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(280,55): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(280,55): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(283,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(283,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(283,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(283,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(283,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(284,71): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(284,71): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(284,71): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(284,71): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(284,71): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(286,80): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(286,80): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(286,80): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(286,80): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(286,80): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(287,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(287,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(287,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(287,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(287,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(288,98): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(288,98): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(288,98): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(288,98): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(288,98): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(288,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(288,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(288,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(288,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(288,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(289,102): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(289,102): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(289,102): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(289,102): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(289,102): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(289,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(289,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(289,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(289,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(289,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(290,82): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(290,82): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(290,82): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(290,82): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(290,82): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(291,83): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(291,83): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(291,83): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(291,83): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(291,83): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(292,82): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(292,82): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(292,82): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(292,82): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(292,82): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(293,83): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(293,83): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(293,83): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(293,83): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(293,83): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(294,82): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(294,82): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(294,82): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(294,82): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(294,82): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(295,83): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(295,83): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(295,83): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(295,83): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(295,83): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(312,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(312,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(312,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(312,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(312,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(317,49): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(317,49): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(317,49): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(317,49): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(317,49): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(328,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(328,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(328,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(328,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(328,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(340,43): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(340,43): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(340,43): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(340,43): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(340,43): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(355,48): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(355,48): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(355,48): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(355,48): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(355,48): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(367,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(367,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(367,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(367,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(367,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(371,48): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(371,48): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(371,48): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(371,48): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(371,48): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(382,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(382,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(382,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(382,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(382,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(399,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(399,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(399,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(399,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(399,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(413,48): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(413,48): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(413,48): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(413,48): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(413,48): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(425,55): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(425,55): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(425,55): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(425,55): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(425,55): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(429,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(429,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(429,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(429,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(429,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(430,61): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(430,61): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(430,61): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(430,61): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(430,61): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(432,80): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(432,80): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(432,80): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(432,80): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(432,80): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(433,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(433,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(433,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(433,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(433,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(434,98): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(434,98): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(434,98): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(434,98): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(434,98): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(434,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(434,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(434,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(434,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(434,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(435,102): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(435,102): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(435,102): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(435,102): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(435,102): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(435,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(435,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(435,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(435,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(435,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(436,85): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(436,85): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(436,85): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(436,85): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(436,85): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(437,112): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(437,112): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(437,112): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(437,112): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(437,112): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(437,77): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(437,77): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(437,77): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(437,77): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(437,77): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(438,104): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(438,104): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(438,104): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(438,104): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(438,104): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(438,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(438,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(438,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(438,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(438,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(439,83): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(439,83): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(439,83): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(439,83): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(439,83): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(440,81): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(440,81): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(440,81): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(440,81): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(440,81): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(441,83): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(441,83): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(441,83): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(441,83): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(441,83): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(443,112): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(443,112): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(443,112): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(443,112): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(443,112): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(443,77): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(443,77): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(443,77): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(443,77): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(443,77): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(444,112): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(444,112): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(444,112): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(444,112): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(444,112): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(444,77): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(444,77): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(444,77): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(444,77): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(444,77): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(445,107): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(445,107): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(445,107): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(445,107): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(445,107): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(445,77): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(445,77): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(445,77): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(445,77): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(445,77): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(446,108): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(446,108): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(446,108): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(446,108): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(446,108): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(446,77): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(446,77): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(446,77): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(446,77): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(446,77): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(447,107): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(447,107): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(447,107): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(447,107): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(447,107): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(447,77): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(447,77): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(447,77): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(447,77): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(447,77): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(464,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(464,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(464,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(464,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(464,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(477,88): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(477,88): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(477,88): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(477,88): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(477,88): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(480,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(480,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(480,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(480,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(480,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(486,84): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(486,84): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(486,84): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(486,84): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(486,84): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(489,48): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(489,48): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(489,48): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(489,48): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(489,48): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(499,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(499,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(499,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(499,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(499,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(500,48): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(500,48): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(500,48): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(500,48): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(500,48): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(512,88): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(512,88): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(512,88): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(512,88): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(512,88): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(515,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(515,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(515,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(515,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(515,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(518,48): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(518,48): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(518,48): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(518,48): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(518,48): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(519,42): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(519,42): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(519,42): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(519,42): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(519,42): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(528,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(528,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(528,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(528,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(528,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(529,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(529,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(529,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(529,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(529,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(532,48): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(532,48): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(532,48): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(532,48): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(532,48): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(541,56): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(541,56): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(541,56): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(541,56): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(541,56): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(548,52): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(548,52): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(548,52): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(548,52): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(548,52): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(562,84): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(562,84): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(562,84): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(562,84): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(562,84): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(569,42): warning C4244: '=' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(569,42): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(569,42): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(569,42): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(569,42): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(584,55): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(584,55): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(584,55): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(584,55): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(584,55): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(587,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(587,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(587,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(587,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(587,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(588,69): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(588,69): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(588,69): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(588,69): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(588,69): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(590,80): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(590,80): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(590,80): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(590,80): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(590,80): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(591,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(591,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(591,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(591,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(591,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(592,98): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(592,98): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(592,98): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(592,98): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(592,98): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(592,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(592,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(592,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(592,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(592,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(593,102): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(593,102): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(593,102): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(593,102): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(593,102): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(593,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(593,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(593,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(593,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(593,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(595,100): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(595,100): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(595,100): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(595,100): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(595,100): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(595,76): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(595,76): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(595,76): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(595,76): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(595,76): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(596,89): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(596,89): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(596,89): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(596,89): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(596,89): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(597,82): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(597,82): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(597,82): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(597,82): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(597,82): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(598,91): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(598,91): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(598,91): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(598,91): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(598,91): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(599,87): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(599,87): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(599,87): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(599,87): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(599,87): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(600,112): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(600,112): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(600,112): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(600,112): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(600,112): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(600,82): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(600,82): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(600,82): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(600,82): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(600,82): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(602,131): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(602,131): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(602,131): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(602,131): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(602,131): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(602,99): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(602,99): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(602,99): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(602,99): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(602,99): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(602,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(602,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(602,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(602,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(602,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(603,137): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(603,137): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(603,137): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(603,137): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(603,137): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(603,103): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(603,103): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(603,103): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(603,103): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(603,103): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(603,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(603,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(603,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(603,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(603,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(604,131): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(604,131): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(604,131): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(604,131): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(604,131): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(604,99): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(604,99): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(604,99): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(604,99): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(604,99): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(604,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(604,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(604,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(604,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(604,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(605,137): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(605,137): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(605,137): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(605,137): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(605,137): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(605,103): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(605,103): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(605,103): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(605,103): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(605,103): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(605,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(605,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(605,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(605,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(605,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(606,131): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(606,131): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(606,131): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(606,131): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(606,131): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(606,99): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(606,99): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(606,99): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(606,99): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(606,99): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(606,73): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(606,73): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(606,73): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(606,73): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(606,73): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(713,50): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(713,50): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(713,50): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(713,50): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(713,50): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(723,111): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(723,111): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(723,111): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(723,111): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(723,111): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(735,101): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(735,101): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(735,101): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(735,101): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(735,101): warning C4244:         ]
+D:\ProjectC++\Project1\Project1\Game.cpp(748,103): warning C4244: 'argument' : conversion de 'T' en 'float', perte possible de données
+D:\ProjectC++\Project1\Project1\Game.cpp(748,103): warning C4244:         with
+D:\ProjectC++\Project1\Project1\Game.cpp(748,103): warning C4244:         [
+D:\ProjectC++\Project1\Project1\Game.cpp(748,103): warning C4244:             T=unsigned int
+D:\ProjectC++\Project1\Project1\Game.cpp(748,103): warning C4244:         ]
+  Project1.vcxproj -> D:\ProjectC++\Project1\x64\Debug\Project1.exe

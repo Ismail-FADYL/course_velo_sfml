@@ -33,7 +33,8 @@ Style::Style(float width, float height) : selectedOptionIndex(0)
     }
 }
 
-void Style::moveUp() {
+void Style::moveUp() 
+{
     if (selectedOptionIndex > 0) {
         options[selectedOptionIndex].setFillColor(sf::Color::White);
         selectedOptionIndex--;
@@ -41,7 +42,8 @@ void Style::moveUp() {
     }
 }
 
-void Style::moveDown() {
+void Style::moveDown() 
+{
     if (selectedOptionIndex < options.size() - 1) {
         options[selectedOptionIndex].setFillColor(sf::Color::White);
         selectedOptionIndex++;
@@ -57,7 +59,6 @@ int Style::display(sf::RenderWindow& window) {
                 window.close();
                 return -1; 
             }
-
             if (event.type == sf::Event::KeyPressed) {
                 if (event.key.code == sf::Keyboard::Up) {
                     moveUp();
@@ -76,7 +77,6 @@ int Style::display(sf::RenderWindow& window) {
         window.draw(titleText);
         for (const auto& option : options) 
         {
-
             window.draw(option);
         }
         window.display();

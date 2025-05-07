@@ -4,7 +4,6 @@
 
 Menu::Menu(float width, float height): selectedOptionIndex(0)
 {
-    // Charger la police
     try
     {
         font.loadFromFile("ComicRelief-Regular.ttf");
@@ -22,24 +21,20 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
 		std::cerr << "Erreur de chargement de l'image de fond : " << e.what() << std::endl;
     }
  
-
-    // Centrer le fond
-	sf::Vector2u textureSize = backgroundTexture.getSize();  //pour obtenir la taille de l'image
-	sf::Vector2u windowSize(width, height);   //pour obtenir la taille de la fenetre
-	background.setTexture(backgroundTexture);  //pour appliquer l'image de fond
+	sf::Vector2u textureSize = backgroundTexture.getSize(); 
+	sf::Vector2u windowSize(width, height);
+	background.setTexture(backgroundTexture);
     float scaleX =float(windowSize.x) / textureSize.x;  
     float scaleY =float(windowSize.y) / textureSize.y;
-	background.setScale(scaleX, scaleY);  //pour redimensionner l'image de fond
+	background.setScale(scaleX, scaleY);
    
-
-
     titleText.setFont(font);
-    titleText.setString("Course a Velo");
+    titleText.setString("Course a Moto");
     titleText.setCharacterSize(100);
+	titleText.setStyle(sf::Text::Bold);
     titleText.setFillColor(sf::Color::White);
-	titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, height * 0.1);  //pour centrer les trois menu
+	titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, height * 0.1);
 
-    // Initialiser les options du menu
     std::vector<std::string> options = { "Jouer","Style", "A propos", "Quitter" };
     int i;
     for ( i = 0; i < options.size(); ++i)
@@ -47,14 +42,12 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
         sf::Text text;
         text.setFont(font);
         text.setString(options[i]);
-        text.setCharacterSize(40);
-        text.setFillColor(i == 0 ? sf::Color::Red : sf::Color::Black);
-        text.setPosition(width / 4 - text.getGlobalBounds().width / 2, height * 0.4f + i * 45);
+        text.setCharacterSize(60);
+        text.setFillColor(i == 0 ? sf::Color::Red : sf::Color::White);
+        text.setPosition(width / 4 - text.getGlobalBounds().width / 2, height * 0.4f + i * 70);
         menuOptions.push_back(text);
     }
 }
-
-
 void Menu::draw(sf::RenderWindow& window)
 {
     window.draw(background);
@@ -62,11 +55,6 @@ void Menu::draw(sf::RenderWindow& window)
 
     for (auto& option : menuOptions)
     {
-        // Appliquer un effet d'animation aux options sélectionnées
-        if (&option == &menuOptions[selectedOptionIndex])
-        {
-            option.setPosition(option.getPosition().x ,option.getPosition().y);
-        }
         window.draw(option);
     }
 }
@@ -75,7 +63,7 @@ void Menu::moveUp()
 {
     if (selectedOptionIndex > 0)
     {
-        menuOptions[selectedOptionIndex].setFillColor(sf::Color::Black);
+        menuOptions[selectedOptionIndex].setFillColor(sf::Color::White);
         selectedOptionIndex--;
         menuOptions[selectedOptionIndex].setFillColor(sf::Color::Red);
     }
@@ -85,7 +73,7 @@ void Menu::moveDown()
 {
     if (selectedOptionIndex < 3)
     {
-        menuOptions[selectedOptionIndex].setFillColor(sf::Color::Black);
+        menuOptions[selectedOptionIndex].setFillColor(sf::Color::White);
         selectedOptionIndex++;
         menuOptions[selectedOptionIndex].setFillColor(sf::Color::Red);
     }

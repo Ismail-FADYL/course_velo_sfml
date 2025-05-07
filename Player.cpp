@@ -5,27 +5,22 @@ Player::Player()
 {
     try
     {
-        texture.loadFromFile("Fenetre/IImage.jpeg");
+        texture.loadFromFile("Fenetre/Moto.png");
 	}
 	catch (const std::exception& e)
 	{
 		std::cerr << "Erreur de chargement de la texture : " << e.what() << std::endl;
 
-	}
-    
-    
+	}    
     sprite.setTexture(texture);
-	sprite.setScale(0.15f, 0.15f);
+	sprite.setScale(0.2f, 0.2f);
 	sf::Vector2u textureSize = texture.getSize();
-	sprite.setOrigin(textureSize.x / 2.0f, textureSize.y / 2.0f);
-	
+	sprite.setOrigin(textureSize.x / 2, textureSize.y / 2);
 }
 void Player::setPosition(float x, float y)
 {
 	sprite.setPosition(x, y);
 }
-
-
 void Player::draw(sf::RenderWindow& window)
 {
     window.draw(sprite);
@@ -47,4 +42,8 @@ void Player::setRotation(float angle)
 void Player::setScale(float x, float y)
 {
 	sprite.setScale(x, y); // Applique l'échelle au sprite
+}
+sf::Vector2f Player::getPosition() const
+{
+	return sprite.getPosition();
 }

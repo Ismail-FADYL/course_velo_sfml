@@ -1,10 +1,14 @@
+#ifndef MENU_H
+#define MENU_H
+
+
 #include <SFML/Graphics.hpp>  
 
 class Menu  
 {  
 private:  
 	//float width, height;
-	sf::RenderWindow window;///nouvel window
+	sf::RenderWindow window;
    sf::Font font;  
    sf::Texture backgroundTexture;  
    sf::Sprite background;  
@@ -17,6 +21,6 @@ public:
 	void moveUp();
 	void moveDown();
 	int getSelectedOption() const;
-
-
 };
+
+#endif

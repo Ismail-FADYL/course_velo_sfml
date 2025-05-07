@@ -10,36 +10,30 @@
 int main()
 {
 	int selectedStyle = 1;
-    // Dimensions de la fenêtre
     const float windowWidth = 800.0f;
     const float windowHeight = 600.0f;
-
-    // Création de la fenêtre SFML
-    sf::RenderWindow window(sf::VideoMode(windowWidth, windowHeight), "Jeu de course A velo");
+    sf::RenderWindow window(sf::VideoMode(windowWidth, windowHeight), "Jeu de course");
     window.setFramerateLimit(60);
-
-    // Initialisation du menu principal
     Menu menu(windowWidth, windowHeight);
-
-    // Initialisation de la section "À propos"
     About about(windowWidth, windowHeight);
+    Style styleMenu(windowWidth, windowHeight);
 
-    enum GameState { MENU,STYLE, PLAY, ABOUT, EXIT };
-    GameState currentState = MENU;
+    std::vector<std::string> options = { "MENU","STYLE", "PLAY", "ABOUT", "EXIT"};
+     std::string currentState = "MENU";
 
-    // Boucle principale
     while (window.isOpen())
     {
         sf::Event event;
 
         while (window.pollEvent(event))
         {
+            
             if (event.type == sf::Event::Closed)
             {
                 window.close();
             }
 
-            if (currentState == MENU)
+            if (currentState == "MENU")
             {
                 if (event.type == sf::Event::KeyPressed)
                 {
@@ -56,67 +50,67 @@ int main()
                         int selectedOption = menu.getSelectedOption();
                         if (selectedOption == 0) // Jouer
                         {
-                            currentState = PLAY;
+                            currentState = "PLAY";
                         }
                         else if (selectedOption == 1) // Style
                         {
-                            currentState = STYLE;
+                            currentState = "STYLE";
                         }
 
                         else if (selectedOption == 2) // À propos
                         {
-                            currentState = ABOUT;
+                            currentState = "ABOUT";
                         }
                         else if (selectedOption == 3) // Quitter
                         {
-                            currentState = EXIT;
+                            currentState = "EXIT";
                         }
                     }
                 }
             }
-            else if (currentState == ABOUT)
+            else if (currentState == "ABOUT")
             {
                 if (event.type == sf::Event::KeyPressed && event.key.code == sf::Keyboard::Escape)
                 {
-                    currentState = MENU;
+                    currentState = "MENU";
                 }
             }
         }
 
         // Gestion des états
-        if (currentState == MENU)
+        if (currentState == "MENU")
         {
             menu.draw(window);
             window.display();
         }
 
         //Le style de jeux
-        else if (currentState == STYLE)
+        else if (currentState == "STYLE")
         {
-            Style styleMenu(windowWidth, windowHeight);
+            
             int style = styleMenu.display(window);
             if (style == -1) {
-                currentState = MENU; 
+                currentState = "MENU";
             }
             else {
                 selectedStyle = style;
-                std::cout << "Style sélectionné : " << selectedStyle << std::endl;
-                currentState = MENU;
+                std::cout << "Style selectionne : " << selectedStyle << std::endl;
+                currentState = "MENU";
             }
         }
-        else if (currentState == PLAY)
+        else if (currentState == "PLAY")
         {
             Game game(selectedStyle);
             game.run(); // La méthode run() gère son propre rendu
-            currentState = MENU;
+            currentState = "MENU";
         }
-        else if (currentState == ABOUT)
+        else if (currentState == "ABOUT")
         {
             window.clear(sf::Color::Black); // Fond noir pour la section "À propos"
             about.draw(window);
             window.display();
         }
-        else if (currentState == EXIT)
+        else if (currentState == "EXIT")
         {
             window.close();
         } 

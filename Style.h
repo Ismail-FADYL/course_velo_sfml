@@ -5,7 +5,8 @@
 #include <vector>
 #include <string>
 
-class Style {
+class Style
+{
 public:
     Style(float width, float height);
     int display(sf::RenderWindow& window); 
@@ -15,7 +16,6 @@ private:
     sf::Text titleText;
     std::vector<sf::Text> options;
     int selectedOptionIndex;
-
     void moveUp();
     void moveDown();
 };
