@@ -14,7 +14,7 @@ Menu::Menu(float width, float height): selectedOptionIndex(0)
     }
     try
     {
-        backgroundTexture.loadFromFile("Fenetre/capture2.png");
+        backgroundTexture.loadFromFile("Fenetre/Menu.png");
     }
     catch (const std::exception& e)
     {
