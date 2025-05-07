@@ -34,7 +34,6 @@ private:
 
 public:
     Game(int style);
-    ~Game();
     void run(); 
     void processEvents(); 
     void update(sf::Time deltaTime); 

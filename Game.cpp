@@ -63,14 +63,6 @@ void Game::Collision()
        }
 }
 
-Game::~Game()
-{
-    mesRectangles.clear();
-    Circle.clear();
-    Victoire.clear();
-    Routes.clear();
-}
-
 
 
 
