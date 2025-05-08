@@ -1,8 +1,12 @@
+#include <SFML/Window.hpp> 
 #include <iostream>
 #include "Game.h"
 #include "Menu.h"
 #include "About.h"
 #include "Style.h"
+
+#define windowWidth 800
+#define windowHeight 600
 
 int main()
 {
@@ -16,11 +20,7 @@ int main()
         std::cerr << "Erreur de chargement de la police : " << e.what() << std::endl;
         return -1;
     }
-
-
 	int selectedStyle = 1;
-    const float windowWidth = 800.0f;
-    const float windowHeight = 600.0f;
     sf::RenderWindow window(sf::VideoMode(windowWidth, windowHeight), "Jeu de course");
     window.setFramerateLimit(60);
     Menu menu(windowWidth, windowHeight,font);

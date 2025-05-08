@@ -1,7 +1,9 @@
+#include <SFML/Window.hpp>
 #include "Game.h"
 #include "Style.h"
-
 #include <iostream>
+#include <vector>
+#include <algorithm>
 #define WIDTH  800
 #define HEIGHT  600
 

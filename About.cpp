@@ -24,8 +24,8 @@ About::About(float width, float height, sf::Font& font) : font(font)
         " * Pour toute question, contactez-nous à : \n \ti.fadyl5695@uca.ac.ma || a.ettoumi8595@uca.ac.ma \n\n"
         "Amusez-vous bien !\n\n"
 		"Développé par :\n"
-        "1. FADYL Ismail\n"
-        "2. ET-TOUMI Abdeljalil\n");
+        " - FADYL Ismail\n"
+        " - ET-TOUMI Abdeljalil\n");
 
 
 

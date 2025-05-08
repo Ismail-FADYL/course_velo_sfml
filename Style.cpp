@@ -1,17 +1,16 @@
+#include <SFML/Window.hpp> 
 #include "Style.h"
 #include <iostream>
 
 
 Style::Style(float width, float height, sf::Font& font) : selectedOptionIndex(0) , font(font)
 {
-    // Configurer le titre
     titleText.setFont(font);
     titleText.setString("Choisissez le style de jeu");
     titleText.setCharacterSize(35);
     titleText.setFillColor(sf::Color::White);
     titleText.setPosition(width / 2 - titleText.getGlobalBounds().width / 2, 50);
 
-    // Configurer les options
     std::string labels[] = { "Style 1", "Style 2", "Style 3","Style 4"};
     for (int i = 0; i < 4; ++i) {
         sf::Text option;
@@ -64,7 +63,6 @@ int Style::display(sf::RenderWindow& window) {
             }
         }
 
-        // Afficher le menu
         window.clear(sf::Color::Black);
         window.draw(titleText);
         for (const auto& option : options) 

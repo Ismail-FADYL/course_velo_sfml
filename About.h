@@ -12,7 +12,6 @@ private:
 public:
     About(float width, float height, sf::Font& font);
     void draw(sf::RenderWindow& window);
-
 };
 #endif
 

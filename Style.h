@@ -11,10 +11,10 @@ private:
     sf::Text titleText;
     std::vector<sf::Text> options;
     int selectedOptionIndex;
-    void moveUp();
-    void moveDown();
 public:
     Style(float width, float height, sf::Font& font);
+    void moveUp();
+    void moveDown();
     int display(sf::RenderWindow& window);
 
 };

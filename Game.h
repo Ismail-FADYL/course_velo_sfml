@@ -2,6 +2,7 @@
 #define GAME_H
 #include "Player.h"
 #include <SFML/Graphics.hpp>
+#include <SFML/System.hpp>
 #include <iostream>
 #include <vector>
 
@@ -24,12 +25,10 @@ private:
     Player player;
 	int style; 
 	int collisionCount;
-    sf::Time remainingTime; // Temps restant
-    sf::Clock gameClock;    // Horloge pour mesurer le temps écoulé
+    sf::Time remainingTime;
+    sf::Clock gameClock;
     int isGameOver;
     sf::Clock endGameClock;
-    
-
 public:
     Game(int style);
     void run(); 
