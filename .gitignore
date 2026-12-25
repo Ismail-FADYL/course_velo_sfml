@@ -1,0 +1,75 @@
+# Visual Studio, VS Code et paramètres propres à la machine
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.ipch
+*.tlog
+*.log
+
+# Répertoires de compilation
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+RelWithDebInfo/
+MinSizeRel/
+x64/
+x86/
+Win32/
+out/
+[Bb]uild/
+build-*/
+cmake-build-*/
+
+# CMake, CTest et Ninja
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+Testing/
+compile_commands.json
+.ninja_deps
+.ninja_log
+build.ninja
+/Makefile
+
+# Exécutables, bibliothèques produites localement et fichiers intermédiaires
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.obj
+*.o
+*.pch
+*.a
+*.so
+*.so.*
+*.dylib
+*.lib
+/CourseVelo
+/TestsCourse
+
+# La solution Visual Studio utilise ces bibliothèques statiques fournies avec SFML.
+!/SFML/lib/*.lib
+
+# Archives locales, fichiers système et configuration privée
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example

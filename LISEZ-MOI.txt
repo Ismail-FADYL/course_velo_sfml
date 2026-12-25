@@ -1,0 +1,99 @@
+﻿COURSE À VÉLO
+Programmation C++17  /  SFML 2.6.2
+
+JOUER SOUS WINDOWS 64 BITS
+
+1. Extraire tout le ZIP dans un dossier accessible en écriture.
+2. Ouvrir CourseVelo.exe. Garder le dossier ressources à côté du programme.
+3. Pour commencer, sélectionner Jouer et appuyer sur Entrée.
+   Pour essayer un autre tracé, ouvrir Choisir le circuit, utiliser les quatre
+   flèches, valider avec Entrée puis choisir Jouer.
+
+Le programme fourni à la racine est autonome. SFML et les bibliothèques
+d’exécution de MinGW sont liées statiquement. Aucune DLL SFML à copier.
+
+COMMANDES
+
+Flèches       Diriger le cycliste. Deux touches permettent une diagonale.
+Entrée        Valider un choix ou rejouer à la fin.
+P             Mettre en pause et reprendre. Une perte de focus met en pause.
+R             Recommencer le circuit avec cinq vies et 60 secondes.
+Échap         Revenir au menu. Au menu principal, quitter.
+
+Atteindre le damier avant la fin du chrono. Les pointillés proposent un trajet.
+Un mur ou une balle coûte une vie et renvoie au départ. Le temps continue.
+Les balles rouges apparaissent uniquement sur les circuits 1 et 4.
+
+MODIFIER LE CODE SOUS VISUAL STUDIO 2022
+
+Installer la charge de travail « Développement Desktop en C++ », le compilateur
+MSVC v143 et un SDK Windows 10 ou 11. Ouvrir CourseVelo.sln, sélectionner
+Release et x64 puis utiliser Ctrl+F5. Debug et x64 permettent le débogage.
+
+Le projet utilise les fichiers locaux de SFML/include et SFML/lib.
+La compilation copie les ressources dans bin/Release ou bin/Debug.
+Après une modification, utiliser Ctrl+F5 ou l’exécutable de bin/Release.
+L’exécutable fourni à la racine reste la version initiale.
+
+COMPRENDRE LE PROJET
+
+src/main.cpp         Fenêtre, clavier, écrans et boucle principale.
+src/Circuit.h/.cpp   Tracés, murs, arrivées et couleurs des quatre circuits.
+src/Partie.h/.cpp    Vélo, balles, temps, collisions, vies et résultat.
+src/Affichage.h/.cpp Dessins SFML, menus, préparation des décors et résultats.
+tests/tests.cpp      Tests séparés de la fenêtre du jeu.
+Guide-CourseVelo.pdf Explication du ralentissement et liens avec les neuf TP.
+
+Pour changer la durée ou le nombre de vies, voir DUREE et VIES dans Partie.h.
+Pour changer le tracé, modifier les rectangles et les sommets dans Circuit.cpp.
+Adapter également le texte des écrans d’aide si les règles changent.
+
+COMPILATION FACULTATIVE AVEC CMAKE
+
+Depuis le dossier contenant CMakeLists.txt, avec CMake 3.16 ou supérieur.
+Sous Linux, installer au préalable un compilateur C++17, Make et les en-têtes
+de SFML 2.6.x. SFML 3 utilise une API différente.
+
+  cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+  cmake --build build --parallel
+  cd build
+  ctest --output-on-failure
+  ./CourseVelo
+
+Avec Visual Studio 2022 et CMake sous Windows, utiliser ces commandes à la place.
+
+  cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+  cmake --build build --config Release
+  cd build
+  ctest -C Release --output-on-failure
+  .\Release\CourseVelo.exe
+
+Ne pas ajouter tests/tests.cpp à la cible du jeu. Il possède son propre main.
+
+VÉRIFICATIONS
+
+Les quatre parcours ont été terminés par les tests avec les commandes de
+direction. Le test d’endurance simule 100 parties par circuit sans rendu.
+Le jeu a aussi été exécuté avec affichage sous Linux, dont une partie complète
+jusqu’au temps écoulé. Le binaire Windows x64 a été compilé depuis Linux avec
+MinGW-w64 et SFML 2.6.2. Les imports ont été contrôlés. Le lancement natif
+Windows et la compilation MSVC sont à confirmer sur un PC Windows.
+
+RESSOURCES ET LICENCES
+
+Les photos et illustrations proviennent du dossier Fenetre du projet fourni.
+Les fonds 2 et 3, absents, sont remplacés par background.jpg et Image.jpg.
+Les fonds 1 et 4 étaient déjà des JPEG malgré leur extension .png. Les cinq
+images sont reprises sans retouche. Le cycliste est dessiné avec des formes SFML.
+
+Le dossier SFML inclut les en-têtes et les bibliothèques statiques nécessaires
+à Visual Studio 2022 x64, issus de la distribution SFML 2.6.2 pour VC17.
+https://www.sfml-dev.org/files/SFML-2.6.2-windows-vc17-64-bit.zip
+L’exécutable précompilé utilise la distribution statique pour MinGW x64.
+https://www.sfml-dev.org/files/SFML-2.6.2-windows-gcc-13.1.0-mingw-64-bit.zip
+
+SFML © 2007–2023 Laurent Gomila. Licence dans SFML/license.md.
+Portions of this software are copyright © 1996–2024 The FreeType Project
+(www.freetype.org). All rights reserved.
+Polices Barlow Condensed et Lato sous licence SIL Open Font License.
+Voir le dossier licences pour les notices des polices, de FreeType et de MinGW.
