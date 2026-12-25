@@ -1,5 +1,12 @@
 # Course à vélo
 
+## 👨‍💻 Réalisé par
+
+| Ismail FADYL | Abdjalil TOUMI |
+|:---:|:---:|
+| <img src="https://avatars.githubusercontent.com/u/194432565?v=4" width="90"> | <img src="https://avatars.githubusercontent.com/u/208192009?v=4" width="90"> |
+| [@Ismail-FADYL](https://github.com/Ismail-FADYL) | [@AbdjalilToumi](https://github.com/AbdjalilToumi) |
+
 Jeu de course contre la montre en **C++17** avec **SFML 2.6.2**, réalisé dans le cadre du module de programmation C++.
 
 Tu as **60 secondes et 5 vies** pour atteindre le damier. Chaque collision te ramène au départ et te coûte une vie. Le chronomètre continue de tourner.

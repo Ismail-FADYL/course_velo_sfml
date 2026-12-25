@@ -198,6 +198,7 @@ void Affichage::aide() {
         ecrire(touches[i], titre, 25, 56, 376.f + i * 49, orVif);
         ecrire(actions[i], texte, 18, 181, 378.f + i * 49, papier);
     }
+    ecrire("Réalisé par : Ismail FADYL et Abdeljalil Et_toumi", texte, 19, 56, 570, orVif);
     ecrire("Projet de programmation C++    /    SFML 2.6.2", texte, 15, 56, 608, gris);
     bandeau("Course à vélo", "Échap    /    Retour");
 }
